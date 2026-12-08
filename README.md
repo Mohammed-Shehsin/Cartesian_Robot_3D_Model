@@ -99,36 +99,12 @@ PLC synchronization enables:
 
 ## 📂 Repository Structure
 
-```
-
-Cartesian_Robot_3D_Model/
-│
-├── firmware/
-│   └── stm32_f746_cartesian/
-│       ├── Core/
-│       ├── Drivers/
-│       ├── Middlewares/
-│       ├── LWIP/
-│       ├── .ioc configuration
-│       └── STM32CubeIDE project files
-│
-├── CAD/
-│   ├── project_v1 v6.f3d
-│   └── project_v1 v6.stl
-│
-├── KiCAD/
-│   ├── 3dof_cartesian.kicad_sch
-│   └── 3dof_cartesian.pdf
-│
-├── Docs/
-│   ├── Cartesian_Robot_BOM.pdf
-│   └── pick_and_place_project.pdf
-│
-└── Images/
-├── CAD renders
-└── Assembly and testing photos
-
-```
+| Directory on `main` | Project files |
+| --- | --- |
+| [Fusion360](Fusion360/) | [Full assembly](Fusion360/project_v1_v10_full_cartesian_robot.f3d) and [drawing PDF](Fusion360/project_v1_v10_full_cartesian_robot_drawingviews.pdf) |
+| [KiCAD](KiCAD/) | [KiCad schematic](KiCAD/3dof_cartesian.kicad_sch) and [schematic PDF](KiCAD/3dof_cartesian%20%288%29.pdf) |
+| [TIA_Portal](TIA_Portal/) | [TIA Portal V17 project](TIA_Portal/3deg_Cartesian_Robot.ap17) |
+| [firmware](firmware/) | [STM32CubeIDE project folder](firmware/stm32_f746_cartesian/stm32_f746_cartesian/) and [CubeMX configuration](firmware/stm32_f746_cartesian/stm32_f746_cartesian/stm32_f746_cartesian.ioc) |
 
 ---
 
@@ -186,7 +162,7 @@ Estimated total cost:
 
 **~1137 PLN (~$270 USD)**
 
-Detailed cost breakdown available in `/Docs`.
+The [detailed bill of materials](https://github.com/Mohammed-Shehsin/Cartesian_Robot_3D_Model/blob/master/Docs/Cartesian_Robot_BOM.pdf) is in `Docs/Cartesian_Robot_BOM.pdf` on the `master` branch.
 
 ---
 
